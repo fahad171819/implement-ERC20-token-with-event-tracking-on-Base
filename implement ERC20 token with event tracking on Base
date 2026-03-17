@@ -1,0 +1,6 @@
++ Created BaseToken.sol contract
++ Implemented ERC20-like structure (name, symbol, decimals)
++ Added transfer, approve, and transferFrom functions
++ Emitted Transfer event in constructor for holder indexing
++ Optimized storage mappings for gas efficiency
++ Prepared contract for deployment on Base Sepolia and Base mainnet
